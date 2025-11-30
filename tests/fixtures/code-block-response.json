@@ -1,0 +1,3 @@
+{
+  "answer": "Here's a simple JavaScript example:\n\n```javascript\nconst greeting = \"Hello World\";\nconsole.log(greeting);\n\nfunction add(a, b) {\n  return a + b;\n}\n\nconst result = add(5, 3);\nconsole.log(result);\n```\n\nThis demonstrates basic JavaScript syntax including variables, functions, and console output."
+}

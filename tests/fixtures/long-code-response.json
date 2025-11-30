@@ -1,0 +1,3 @@
+{
+  "answer": "Here's an example with very long lines of code:\n\n```javascript\nconst veryLongVariableName = \"This is a very long line of code that might cause horizontal overflow issues if not handled properly in the UI\";\n\nconst anotherLongLine = { property1: \"value1\", property2: \"value2\", property3: \"value3\", property4: \"value4\", property5: \"value5\" };\n\nfunction functionWithManyParameters(param1, param2, param3, param4, param5, param6, param7, param8, param9, param10) {\n  return param1 + param2 + param3 + param4 + param5 + param6 + param7 + param8 + param9 + param10;\n}\n```\n\nThis tests horizontal scrolling behavior."
+}

@@ -1,0 +1,3 @@
+{
+  "answer": "Use the `console.log()` function to print output. You can also use `const` and `let` for variable declarations, and `Array.map()` for transforming arrays."
+}
